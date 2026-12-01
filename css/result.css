@@ -1,20 +1,20 @@
 body {
     background-color: aliceblue;
-    background-image: url('../image/result_bg.jpg');
+    background-image: url('../images/result_bg.jpg');
     background-position: top center;
     background-repeat: no-repeat;
-
 }
 
 .character {
     width: 100%;
-    max-width: 600px
-    
-    margin
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 20px;
 }
 
 .result {
-    max-width: 660px;
+    max-width: 600px;
     margin-left: auto;
     margin-right: auto;
 }
@@ -31,7 +31,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-
+    text-align: center;
 }
 
 .result h3 {
@@ -48,11 +48,10 @@ body {
     height: 200px;
     gap: 10px;
 }
-
-.result .jobs .job {
+.result .jobs .job{
     flex: 1;
     background-color: white;
-    background-image: url('../image/result_star.png');
+    background-image: url('../images/result_star.png');
     background-position: center center;
     background-repeat: no-repeat;
     font-size: 30px;
@@ -60,13 +59,22 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    border: ipx solid gold;
+    border: 1px solid gold;
     border-radius: 20px;
-
 }
 
 .result .lecture img {
-    width: 100%
-    
+    width: 100%;
+    margin-bottom: 40px;
+}
 
+.page-subtitle {
+    color: black;
+}
+
+h1 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 40px;
 }
