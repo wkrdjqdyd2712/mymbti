@@ -16,7 +16,7 @@ const questionEl = document.querySelector('.question')
 const choice1El = document.querySelector('.choice1')
 const choice2El = document.querySelector('.choice2')
 // 프로그래스바의 노랑색 위치
-const progressValueEl = document.querySelector('.progress .value')
+const progressValueEl = document.querySelector('.progress .value') 
 
 // 질문 답을 선택했을 때 이벤트가 발생하도록 처리
 // 해당 버튼이 눌리면 정의된 함수가 실행되도록 함.
@@ -44,7 +44,7 @@ function renderQuestion() {
     // 진행막대 보이기
     // 10%~100%, currentNumber : 0 ~ 9
     const percent = (currentNumber + 1) * 10
-    progressValueEl.style.width = percent + '%'
+    progressValueEl.style.width = percent + '%' 
 }
 // 함수를 호출
 renderQuestion()
@@ -59,6 +59,6 @@ function nextQuestion(choiceNumber){
     mbti = mbti + question.choices[choiceNumber].value
     console.log('mbti = ' + mbti)
     currentNumber = currentNumber + 1
-
+    
     renderQuestion()
 }

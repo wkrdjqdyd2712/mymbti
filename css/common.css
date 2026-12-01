@@ -4,12 +4,14 @@ body {
     padding-bottom: 80px;
     /* 한글단어별 줄바꿈 */
     word-break: keep-all;
-    
 }
-/* 모든 이미지 블럭 요소로 변경 */
-img{
+
+/* 모든 이미지 블럭요소로 변경 */
+img {
     display: block;
 }
+
+
 .page-title {
     font-size: 50px;
     font-weight: 800;
